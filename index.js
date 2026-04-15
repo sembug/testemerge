@@ -3,6 +3,7 @@ function main() {
 }
 
 function add(a, b) {
+    console.log("soma", a, b);
     return a + b;
 } 
 
