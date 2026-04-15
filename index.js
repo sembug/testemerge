@@ -4,6 +4,7 @@ function main() {
 
 function add(a, b) {
     console.log("Adding " + a + " and " + b);
+    console.log("soma", a, b);
     return a + b;
 } 
 
